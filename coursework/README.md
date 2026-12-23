@@ -6,11 +6,12 @@
 
 | 日期 | 主題 | 程式 |
 | --- | --- | --- |
+| 10/19 | Fashion-MNIST 服飾分類，依作業 PDF 重建，學習率 0.005、訓練 15 個 epoch | [Colab 筆記本（重建版）](assignments/1019-fashion-mnist/rebuilt_assignment.ipynb) |
 | 11/02 | 工地安全檢查 Construction-PPE，頭部安全帽分類與電子圍籬 | [Colab 筆記本](assignments/1102-construction-ppe/assignment.ipynb) · [Python 程式](assignments/1102-construction-ppe/construction_ppe_colab.py) |
 
 開啟 11/02 筆記本後，可在 Colab 選擇 T4 GPU，並在程式提示時提供原課程使用的 `construction-ppe.zip`。程式會處理標註、訓練三層 CNN 與 ResNet18、執行獨立測試並產生警報示範。
 
-10/19 的課程紀錄保有作業題目與執行結果截圖。原始程式尚待補齊。
+10/19 的重建版依 PDF 截圖的十類服飾標籤選用 Fashion-MNIST。筆記本使用 CNN 和 Adam，並產生訓練曲線、測試準確率、分類報告與混淆矩陣。重建版在 RTX 4050 實跑 15 個 epoch，測試集答對 9,117 / 10,000 張，準確率為 91.17%。
 
 ## 練習程式碼
 
